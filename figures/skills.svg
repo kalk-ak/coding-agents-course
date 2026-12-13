@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="fig-sk" viewBox="0 0 760 330" width="760" height="330" role="img" aria-labelledby="sk-title sk-desc" font-family="'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#eef5fb">
+<title id="sk-title">A skill loads only when the task needs it</title>
+<desc id="sk-desc">The agent always has AGENTS.md and a one-line description of each skill. When you ask for a new severe_hypertension flag, the add-vital-rule description matches, so the agent reads that skill's full SKILL.md: update the spec first, test the exact boundary, change the code until the tests pass, and never edit old tests.</desc>
+<style>
+.sk-mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes sk1{0%,4.00%{opacity:0;transform:translateY(6px)}8.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.sk1{animation:sk1 11s ease-in-out 0.0s infinite both;}
+@keyframes sk2{0%,24.00%{opacity:0;transform:translateY(0px)}28.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.sk2{animation:sk2 11s ease-in-out 0.0s infinite both;}
+@keyframes sk3{0%,14.00%{stroke-dashoffset:1}22.00%,94.00%{stroke-dashoffset:0;opacity:1}98.00%,100%{stroke-dashoffset:0;opacity:0}}
+.sk3{animation:sk3 11s ease-out 0.0s infinite both;stroke-dasharray:1}
+@keyframes sk4{0%,22.00%{opacity:0;transform:translateY(0px)}26.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.sk4{animation:sk4 11s ease-in-out 0.0s infinite both;}
+@keyframes sk5{0%,32.00%{opacity:0;transform:translateY(0px)}36.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.sk5{animation:sk5 11s ease-in-out 0.0s infinite both;}
+@keyframes sk6{0%,36.00%{opacity:0;transform:scaleY(0)}41.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.sk6{animation:sk6 11s ease-in-out 0.0s infinite both;transform-box:fill-box;transform-origin:top center}
+@media (prefers-reduced-motion:reduce){.fig-sk *{animation:none!important}}
+</style>
+<defs><marker id="sk-tip-8fd3ff" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8fd3ff"/></marker></defs>
+<rect x="0.75" y="0.75" width="758.5" height="328.5" rx="16" fill="#061b30" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/>
+<text x="24" y="86" font-size="12.5" fill="#a8c0d6">you ask</text>
+<g class="sk1"><rect x="24" y="96" width="230" height="74" rx="16" fill="#0f3152" stroke="#8fd3ff" stroke-width="1.5"/><text x="40" y="124">Add a new flag:</text><text x="40" y="150" font-size="13" class="sk-mono">severe_hypertension</text></g>
+<rect x="290" y="24" width="446" height="286" rx="14" fill="#0a2540" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/>
+<text x="306" y="52" font-size="15" font-weight="600">What the agent has loaded</text>
+<text x="720" y="52" font-size="12.5" fill="#a8c0d6" text-anchor="end">its context</text>
+<rect x="306" y="66" width="414" height="32" rx="8" fill="#0f3152"/>
+<text x="320" y="87" font-size="13.5">AGENTS.md <tspan fill="#a8c0d6">(always)</tspan></text>
+<rect x="306" y="108" width="414" height="30" rx="8" fill="#0f3152"/>
+<g class="sk2"><rect x="306" y="108" width="414" height="30" rx="8" fill="#14406a" stroke="#8fd3ff" stroke-width="2"/></g>
+<text x="320" y="128" font-size="13"><tspan font-weight="600">add-vital-rule</tspan><tspan fill="#a8c0d6">: add or change a flag or threshold</tspan></text>
+<rect x="306" y="146" width="414" height="30" rx="8" fill="#0f3152"/>
+<text x="320" y="166" font-size="13"><tspan font-weight="600">release</tspan><tspan fill="#a8c0d6">: steps to ship a new version</tspan></text>
+<rect x="306" y="184" width="414" height="30" rx="8" fill="#0f3152"/>
+<text x="320" y="204" font-size="13"><tspan font-weight="600">weekly-report</tspan><tspan fill="#a8c0d6">: build the weekly summary</tspan></text>
+<g class="sk3"><path d="M 256 133 C 282 133, 280 123, 302 123" fill="none" stroke="#8fd3ff" stroke-width="2" stroke-linecap="round" pathLength="1"/></g>
+<g class="sk4"><path d="M 296 123 L 302 123" fill="none" stroke="#8fd3ff" stroke-width="2" stroke-linecap="round" marker-end="url(#sk-tip-8fd3ff)"/></g>
+<g class="sk5"><path d="M 722 123 C 732 123, 732 262, 724 262" fill="none" stroke="#8fd3ff" stroke-width="1.8" stroke-linecap="round" marker-end="url(#sk-tip-8fd3ff)"/></g>
+<g class="sk6"><rect x="306" y="226" width="414" height="74" rx="8" fill="#14406a" stroke="#8fd3ff" stroke-width="1.5"/><text x="320" y="248" font-size="13.5" font-weight="600">add-vital-rule/SKILL.md, read in full</text><text x="320" y="271" font-size="12.5">1. Update the spec first</text><text x="320" y="290" font-size="12.5">2. Test the exact boundary</text><text x="522" y="271" font-size="12.5">3. Code until tests pass</text><text x="522" y="290" font-size="12.5">4. Never edit old tests</text></g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="fig-fm" viewBox="0 0 760 232" width="760" height="232" role="img" aria-labelledby="fm-title fm-desc" font-family="'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#eef5fb">
+<title id="fm-title">Felt faster, measured slower</title>
+<desc id="fm-desc">Bar chart from METR's 2025 study of experienced developers using AI tools. They felt about 20% faster, but were measured as 19% slower.</desc>
+<style>
+.fm-mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes fm1{from{transform:scaleX(0)}to{transform:none}}
+.fm1{animation:fm1 1.0s ease-out 0.3s 1 both;transform-box:fill-box;transform-origin:left center}
+@keyframes fm2{from{transform:scaleX(0)}to{transform:none}}
+.fm2{animation:fm2 1.0s ease-out 0.9s 1 both;transform-box:fill-box;transform-origin:right center}
+@keyframes fm3{from{opacity:0}to{opacity:1}}
+.fm3{animation:fm3 0.6s ease-out 1.2s 1 both;}
+@keyframes fm4{from{opacity:0}to{opacity:1}}
+.fm4{animation:fm4 0.6s ease-out 1.8s 1 both;}
+@media (prefers-reduced-motion:reduce){.fig-fm *{animation:none!important}}
+</style>
+<rect x="0.75" y="0.75" width="758.5" height="230.5" rx="16" fill="#061b30" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/>
+<text x="32" y="44" font-size="18" fill="#eef5fb" font-weight="600">Felt faster, measured slower</text>
+<text x="32" y="67" font-size="14" fill="#a8c0d6">METR's 2025 study of experienced developers using AI tools</text>
+<text x="32" y="119">How fast it felt</text>
+<text x="32" y="165">What was measured</text>
+<g class="fm1"><title>Felt about 20% faster</title><rect x="460" y="100" width="160" height="28" rx="4" fill="#3d9df0"/></g>
+<g class="fm2"><title>Measured 19% slower</title><rect x="308" y="146" width="152" height="28" rx="4" fill="#f0507e"/></g>
+<g class="fm3"><text x="630" y="119" font-weight="600">20% faster</text></g>
+<g class="fm4"><text x="298" y="165" font-weight="600" text-anchor="end">19% slower</text></g>
+<path d="M 460 90 L 460 184" fill="none" stroke="#8597ab" stroke-width="1.5" stroke-linecap="round"/>
+<text x="452" y="206" font-size="12.5" fill="#a8c0d6" text-anchor="end">← slower</text>
+<text x="468" y="206" font-size="12.5" fill="#a8c0d6">faster →</text>
+</svg>

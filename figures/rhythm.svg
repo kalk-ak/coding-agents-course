@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="fig-rh" viewBox="0 0 760 236" width="760" height="236" role="img" aria-labelledby="rh-title rh-desc" font-family="'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#eef5fb">
+<title id="rh-title">The rhythm of a task: look, plan, do, check, commit</title>
+<desc id="rh-desc">Five steps in a row: look (read and explain, no changes), plan (agree on the steps), do (make the change), check (tests and git diff) and commit (save a checkpoint). If the check fails, go back to do and try again.</desc>
+<style>
+.rh-mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes rh1{0.00%{opacity:0}54.20%{opacity:0}55.00%{opacity:1}62.00%{opacity:1}62.80%{opacity:0}100.00%{opacity:0}}
+.rh1{animation:rh1 12s linear 0.0s infinite both;opacity:0}
+@keyframes rh2{0.00%{opacity:1}13.00%{opacity:1}13.80%{opacity:0}100.00%{opacity:0}}
+.rh2{animation:rh2 12s linear 0.0s infinite both;opacity:0}
+@keyframes rh3{0.00%{opacity:0}14.20%{opacity:0}15.00%{opacity:1}27.00%{opacity:1}27.80%{opacity:0}100.00%{opacity:0}}
+.rh3{animation:rh3 12s linear 0.0s infinite both;opacity:0}
+@keyframes rh4{0.00%{opacity:0}28.20%{opacity:0}29.00%{opacity:1}41.00%{opacity:1}41.80%{opacity:0}57.20%{opacity:0}58.00%{opacity:1}70.00%{opacity:1}70.80%{opacity:0}100.00%{opacity:0}}
+.rh4{animation:rh4 12s linear 0.0s infinite both;opacity:0}
+@keyframes rh5{0.00%{opacity:0}42.20%{opacity:0}43.00%{opacity:1}56.00%{opacity:1}56.80%{opacity:0}71.20%{opacity:0}72.00%{opacity:1}84.00%{opacity:1}84.80%{opacity:0}100.00%{opacity:0}}
+.rh5{animation:rh5 12s linear 0.0s infinite both;opacity:0}
+@keyframes rh6{0.00%{opacity:0}85.20%{opacity:0}86.00%{opacity:1}99.00%{opacity:1}99.80%{opacity:0}100.00%{opacity:0}}
+.rh6{animation:rh6 12s linear 0.0s infinite both;opacity:0}
+@keyframes rh7{0.00%{opacity:0}44.20%{opacity:0}45.00%{opacity:1}56.00%{opacity:1}56.80%{opacity:0}100.00%{opacity:0}}
+.rh7{animation:rh7 12s linear 0.0s infinite both;opacity:0}
+@keyframes rh8{0.00%{opacity:0}73.20%{opacity:0}74.00%{opacity:1}99.00%{opacity:1}99.80%{opacity:0}100.00%{opacity:0}}
+.rh8{animation:rh8 12s linear 0.0s infinite both;opacity:0}
+@media (prefers-reduced-motion:reduce){.fig-rh *{animation:none!important}}
+</style>
+<defs><marker id="rh-tip-a8c0d6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#a8c0d6"/></marker><marker id="rh-tip-ff5c8a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#ff5c8a"/></marker><marker id="rh-tip-8fd3ff" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8fd3ff"/></marker></defs>
+<rect x="0.75" y="0.75" width="758.5" height="234.5" rx="16" fill="#061b30" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/>
+<path d="M 518 90 C 500 50, 398 50, 386 90" fill="none" stroke="#a8c0d6" stroke-width="1.8" stroke-linecap="round" marker-end="url(#rh-tip-a8c0d6)" stroke-dasharray="4 5" stroke-opacity=".7"/>
+<g class="rh1"><path d="M 518 90 C 500 50, 398 50, 386 90" fill="none" stroke="#ff5c8a" stroke-width="2.5" stroke-linecap="round" marker-end="url(#rh-tip-ff5c8a)"/></g>
+<text x="452" y="46" font-size="12.5" fill="#a8c0d6" text-anchor="middle">not right? back to Do</text>
+<path d="M 126 118 L 200 118" fill="none" stroke="#8fd3ff" stroke-width="2" stroke-linecap="round" marker-end="url(#rh-tip-8fd3ff)" stroke-opacity=".7"/>
+<path d="M 270 118 L 344 118" fill="none" stroke="#8fd3ff" stroke-width="2" stroke-linecap="round" marker-end="url(#rh-tip-8fd3ff)" stroke-opacity=".7"/>
+<path d="M 414 118 L 488 118" fill="none" stroke="#8fd3ff" stroke-width="2" stroke-linecap="round" marker-end="url(#rh-tip-8fd3ff)" stroke-opacity=".7"/>
+<path d="M 558 118 L 632 118" fill="none" stroke="#8fd3ff" stroke-width="2" stroke-linecap="round" marker-end="url(#rh-tip-8fd3ff)" stroke-opacity=".7"/>
+<circle cx="92" cy="118" r="30" fill="#0f3152" stroke="#8fd3ff" stroke-width="1.5"/>
+<g class="rh2"><circle cx="92" cy="118" r="38" fill="none" stroke="#8fd3ff" stroke-width="2" opacity=".45"/><circle cx="92" cy="118" r="30" fill="#14406a" stroke="#8fd3ff" stroke-width="3"/></g>
+<text x="92" y="124" font-size="17" font-weight="600" text-anchor="middle">1</text>
+<text x="92" y="172" font-weight="600" text-anchor="middle">Look</text>
+<text x="92" y="192" font-size="12.5" fill="#a8c0d6" text-anchor="middle">read, no changes</text>
+<circle cx="236" cy="118" r="30" fill="#0f3152" stroke="#8fd3ff" stroke-width="1.5"/>
+<g class="rh3"><circle cx="236" cy="118" r="38" fill="none" stroke="#8fd3ff" stroke-width="2" opacity=".45"/><circle cx="236" cy="118" r="30" fill="#14406a" stroke="#8fd3ff" stroke-width="3"/></g>
+<text x="236" y="124" font-size="17" font-weight="600" text-anchor="middle">2</text>
+<text x="236" y="172" font-weight="600" text-anchor="middle">Plan</text>
+<text x="236" y="192" font-size="12.5" fill="#a8c0d6" text-anchor="middle">agree on steps</text>
+<circle cx="380" cy="118" r="30" fill="#0f3152" stroke="#8fd3ff" stroke-width="1.5"/>
+<g class="rh4"><circle cx="380" cy="118" r="38" fill="none" stroke="#8fd3ff" stroke-width="2" opacity=".45"/><circle cx="380" cy="118" r="30" fill="#14406a" stroke="#8fd3ff" stroke-width="3"/></g>
+<text x="380" y="124" font-size="17" font-weight="600" text-anchor="middle">3</text>
+<text x="380" y="172" font-weight="600" text-anchor="middle">Do</text>
+<text x="380" y="192" font-size="12.5" fill="#a8c0d6" text-anchor="middle">make the change</text>
+<circle cx="524" cy="118" r="30" fill="#0f3152" stroke="#8fd3ff" stroke-width="1.5"/>
+<g class="rh5"><circle cx="524" cy="118" r="38" fill="none" stroke="#8fd3ff" stroke-width="2" opacity=".45"/><circle cx="524" cy="118" r="30" fill="#14406a" stroke="#8fd3ff" stroke-width="3"/></g>
+<text x="524" y="124" font-size="17" font-weight="600" text-anchor="middle">4</text>
+<text x="524" y="172" font-weight="600" text-anchor="middle">Check</text>
+<text x="524" y="192" font-size="12.5" fill="#a8c0d6" text-anchor="middle">tests and git diff</text>
+<circle cx="668" cy="118" r="30" fill="#0f3152" stroke="#8fd3ff" stroke-width="1.5"/>
+<g class="rh6"><circle cx="668" cy="118" r="38" fill="none" stroke="#8fd3ff" stroke-width="2" opacity=".45"/><circle cx="668" cy="118" r="30" fill="#14406a" stroke="#8fd3ff" stroke-width="3"/></g>
+<text x="668" y="124" font-size="17" font-weight="600" text-anchor="middle">5</text>
+<text x="668" y="172" font-weight="600" text-anchor="middle">Commit</text>
+<text x="668" y="192" font-size="12.5" fill="#a8c0d6" text-anchor="middle">save a checkpoint</text>
+<g class="rh7"><text x="524" y="222" font-size="13.5" fill="#ff5c8a" font-weight="600" text-anchor="middle">✗ 1 test failed</text></g>
+<g class="rh8"><text x="524" y="222" font-size="13.5" fill="#5fe0a8" font-weight="600" text-anchor="middle">✓ all tests pass</text></g>
+</svg>

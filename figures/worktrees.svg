@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="fig-wt" viewBox="0 0 760 420" width="760" height="420" role="img" aria-labelledby="wt-title wt-desc" font-family="'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#eef5fb">
+<title id="wt-title">One shared folder compared with git worktrees</title>
+<desc id="wt-desc">Top: two agents in one folder both edit triage.py, and one agent's half-finished edit breaks the other's tests. Bottom: with worktrees, agent A and agent B each get their own folder on their own branch, make commits, and both branches are merged back into main.</desc>
+<style>
+.wt-mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes wt-flow{to{stroke-dashoffset:-28}}
+.wt-flow{stroke-dasharray:7 7;animation:wt-flow 1.4s linear infinite}
+@keyframes wt1{0%,100%{transform:scale(.7);opacity:.55}50%{transform:scale(1.15);opacity:1}}
+.wt1{animation:wt1 1.6s ease-in-out 0.0s infinite both;transform-box:fill-box;transform-origin:center}
+@keyframes wt2{0%,5.00%{stroke-dashoffset:1}42.00%,94.00%{stroke-dashoffset:0;opacity:1}98.00%,100%{stroke-dashoffset:0;opacity:0}}
+.wt2{animation:wt2 12s ease-out 0.0s infinite both;stroke-dasharray:1}
+@keyframes wt3{0%,10.00%{stroke-dashoffset:1}52.00%,94.00%{stroke-dashoffset:0;opacity:1}98.00%,100%{stroke-dashoffset:0;opacity:0}}
+.wt3{animation:wt3 12s ease-out 0.0s infinite both;stroke-dasharray:1}
+@keyframes wt4{0%,8.00%{opacity:0;transform:translateY(0px)}12.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.wt4{animation:wt4 12s ease-in-out 0.0s infinite both;}
+@keyframes wt5{0%,13.00%{opacity:0;transform:translateY(0px)}17.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.wt5{animation:wt5 12s ease-in-out 0.0s infinite both;}
+@keyframes wt6{0%,46.00%{opacity:0;transform:translateY(0px)}50.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.wt6{animation:wt6 12s ease-in-out 0.0s infinite both;}
+@keyframes wt7{0%,16.00%{opacity:0;transform:scale(.2)}19.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.wt7{animation:wt7 12s ease-in-out 0.0s infinite both;transform-box:fill-box;transform-origin:center}
+@keyframes wt8{0%,28.00%{opacity:0;transform:scale(.2)}31.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.wt8{animation:wt8 12s ease-in-out 0.0s infinite both;transform-box:fill-box;transform-origin:center}
+@keyframes wt9{0%,22.00%{opacity:0;transform:scale(.2)}25.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.wt9{animation:wt9 12s ease-in-out 0.0s infinite both;transform-box:fill-box;transform-origin:center}
+@keyframes wt10{0%,36.00%{opacity:0;transform:scale(.2)}39.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.wt10{animation:wt10 12s ease-in-out 0.0s infinite both;transform-box:fill-box;transform-origin:center}
+@keyframes wt11{0%,44.00%{opacity:0;transform:scale(.2)}47.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.wt11{animation:wt11 12s ease-in-out 0.0s infinite both;transform-box:fill-box;transform-origin:center}
+@keyframes wt12{0%,54.00%{opacity:0;transform:scale(.2)}57.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.wt12{animation:wt12 12s ease-in-out 0.0s infinite both;transform-box:fill-box;transform-origin:center}
+@keyframes wt13{0%,62.00%{opacity:0;transform:scale(.2)}65.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.wt13{animation:wt13 12s ease-in-out 0.0s infinite both;transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion:reduce){.fig-wt *{animation:none!important}}
+</style>
+<defs><marker id="wt-tip-8fd3ff" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8fd3ff"/></marker><marker id="wt-tip-f0507e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#f0507e"/></marker></defs>
+<rect x="0.75" y="0.75" width="758.5" height="418.5" rx="16" fill="#061b30" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/>
+<text x="32" y="48" font-size="16" font-weight="600">One folder, two agents</text>
+<rect x="32" y="64" width="330" height="96" rx="12" fill="#0a2540" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/>
+<path d="M 104 112 L 138 112" fill="none" stroke="#8fd3ff" stroke-width="2" stroke-linecap="round" marker-end="url(#wt-tip-8fd3ff)" class="wt-flow"/>
+<path d="M 290 112 L 256 112" fill="none" stroke="#f0507e" stroke-width="2" stroke-linecap="round" marker-end="url(#wt-tip-f0507e)" class="wt-flow"/>
+<circle cx="82" cy="112" r="20" fill="#14406a" stroke="#8fd3ff" stroke-width="1.5"/>
+<text x="82" y="118" font-size="16" font-weight="600" text-anchor="middle">A</text>
+<circle cx="312" cy="112" r="20" fill="#14406a" stroke="#f0507e" stroke-width="1.5"/>
+<text x="312" y="118" font-size="16" font-weight="600" text-anchor="middle">B</text>
+<rect x="142" y="96" width="110" height="32" rx="8" fill="#0f3152" stroke="#8fd3ff" stroke-width="1.5"/>
+<text x="197" y="117" font-size="13" text-anchor="middle" class="wt-mono">triage.py</text>
+<g class="wt1"><polygon points="197,70 201,80 212,78 204,86 210,95 199,90 192,98 191,88 181,86 190,81" fill="#ff5c8a"/></g>
+<text x="392" y="96" font-size="15" font-weight="600">Both edit the same files.</text>
+<text x="392" y="120" font-size="14" fill="#a8c0d6">One agent's half-finished edit</text>
+<text x="392" y="140" font-size="14" fill="#a8c0d6">breaks the other's tests.</text>
+<path d="M 24 184 L 736 184" fill="none" stroke="rgba(143,211,255,.22)" stroke-width="1" stroke-linecap="round"/>
+<text x="32" y="218" font-size="16" font-weight="600">Worktrees: a folder and a branch each</text>
+<path d="M 96 316 L 716 316" fill="none" stroke="#8597ab" stroke-width="3" stroke-linecap="round"/>
+<text x="86" y="321" font-size="12.5" fill="#a8c0d6" text-anchor="end" class="wt-mono">main</text>
+<path d="M 180 316 C 210 316, 210 268, 240 268 L 470 268 C 500 268, 500 316, 530 316" fill="none" stroke="#8fd3ff" stroke-width="3" stroke-linecap="round" class="wt2" pathLength="1"/>
+<path d="M 180 316 C 210 316, 210 364, 240 364 L 530 364 C 560 364, 560 316, 590 316" fill="none" stroke="#f0507e" stroke-width="3" stroke-linecap="round" class="wt3" pathLength="1"/>
+<g class="wt4"><text x="250" y="256" font-size="12.5" fill="#8fd3ff" class="wt-mono">agent A · ../app-feature-a</text></g>
+<g class="wt5"><text x="250" y="392" font-size="12.5" fill="#ff5c8a" class="wt-mono">agent B · ../app-feature-b</text></g>
+<g class="wt6"><text x="560" y="300" font-size="12.5" fill="#a8c0d6" text-anchor="middle">merge</text></g>
+<circle cx="120" cy="316" r="6" fill="#8597ab" stroke="#061b30" stroke-width="2"/>
+<circle cx="180" cy="316" r="6" fill="#8597ab" stroke="#061b30" stroke-width="2"/>
+<circle cx="300" cy="268" r="6" fill="#8fd3ff" stroke="#061b30" stroke-width="2" class="wt7"/>
+<circle cx="410" cy="268" r="6" fill="#8fd3ff" stroke="#061b30" stroke-width="2" class="wt8"/>
+<circle cx="310" cy="364" r="6" fill="#f0507e" stroke="#061b30" stroke-width="2" class="wt9"/>
+<circle cx="450" cy="364" r="6" fill="#f0507e" stroke="#061b30" stroke-width="2" class="wt10"/>
+<circle cx="530" cy="316" r="6" fill="#8fd3ff" stroke="#061b30" stroke-width="2" class="wt11"/>
+<circle cx="590" cy="316" r="6" fill="#f0507e" stroke="#061b30" stroke-width="2" class="wt12"/>
+<circle cx="670" cy="316" r="6" fill="#8597ab" stroke="#061b30" stroke-width="2" class="wt13"/>
+</svg>

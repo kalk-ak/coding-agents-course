@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="fig-sz" viewBox="0 0 760 272" width="760" height="272" role="img" aria-labelledby="sz-title sz-desc" font-family="'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#eef5fb">
+<title id="sz-title">How long experienced developers keep their rules file</title>
+<desc id="sz-desc">Bar chart of lines in the main AGENTS.md or CLAUDE.md: Peter Steinberger about 800 lines before cutting and 120 after, OpenAI's team about 100, Mitchell Hashimoto's Ghostty about 40. A line marks Anthropic's advice to stay under 200.</desc>
+<style>
+.sz-mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes sz1{from{transform:scaleX(0)}to{transform:none}}
+.sz1{animation:sz1 0.9s ease-out 0.2s 1 both;transform-box:fill-box;transform-origin:left center}
+@keyframes sz2{from{opacity:0}to{opacity:1}}
+.sz2{animation:sz2 0.5s ease-out 0.8s 1 both;}
+@keyframes sz3{from{transform:scaleX(0)}to{transform:none}}
+.sz3{animation:sz3 0.9s ease-out 0.45s 1 both;transform-box:fill-box;transform-origin:left center}
+@keyframes sz4{from{opacity:0}to{opacity:1}}
+.sz4{animation:sz4 0.5s ease-out 1.05s 1 both;}
+@keyframes sz5{from{transform:scaleX(0)}to{transform:none}}
+.sz5{animation:sz5 0.9s ease-out 0.7s 1 both;transform-box:fill-box;transform-origin:left center}
+@keyframes sz6{from{opacity:0}to{opacity:1}}
+.sz6{animation:sz6 0.5s ease-out 1.3s 1 both;}
+@keyframes sz7{from{transform:scaleX(0)}to{transform:none}}
+.sz7{animation:sz7 0.9s ease-out 0.95s 1 both;transform-box:fill-box;transform-origin:left center}
+@keyframes sz8{from{opacity:0}to{opacity:1}}
+.sz8{animation:sz8 0.5s ease-out 1.55s 1 both;}
+@media (prefers-reduced-motion:reduce){.fig-sz *{animation:none!important}}
+</style>
+<rect x="0.75" y="0.75" width="758.5" height="270.5" rx="16" fill="#061b30" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/>
+<text x="32" y="44" font-size="18" fill="#eef5fb" font-weight="600">How long experienced developers keep their rules file</text>
+<text x="32" y="67" font-size="14" fill="#a8c0d6">Lines in the main AGENTS.md or CLAUDE.md</text>
+<path d="M 350.0 84 L 350.0 226" fill="none" stroke="#8597ab" stroke-width="1.5" stroke-linecap="round"/>
+<text x="350.0" y="248" font-size="12.5" fill="#a8c0d6" text-anchor="middle">Anthropic's advice: under 200</text>
+<text x="32" y="106">Steinberger, before</text>
+<g class="sz1"><title>Steinberger, before: about 800 lines</title><rect x="250" y="90" width="400.0" height="22" rx="4" fill="#8597ab"/></g>
+<g class="sz2"><text x="658.0" y="106" font-size="14" font-weight="600">about 800</text></g>
+<text x="32" y="140">Steinberger, after</text>
+<g class="sz3"><title>Steinberger, after: 120 lines</title><rect x="250" y="124" width="60.0" height="22" rx="4" fill="#3d9df0"/></g>
+<g class="sz4"><text x="318.0" y="140" font-size="14" font-weight="600">120</text></g>
+<text x="32" y="174">OpenAI's team</text>
+<g class="sz5"><title>OpenAI's team: about 100 lines</title><rect x="250" y="158" width="50.0" height="22" rx="4" fill="#3d9df0"/></g>
+<g class="sz6"><text x="308.0" y="174" font-size="14" font-weight="600">about 100</text></g>
+<text x="32" y="208">Hashimoto (Ghostty)</text>
+<g class="sz7"><title>Hashimoto (Ghostty): about 40 lines</title><rect x="250" y="192" width="20.0" height="22" rx="4" fill="#3d9df0"/></g>
+<g class="sz8"><text x="278.0" y="208" font-size="14" font-weight="600">about 40</text></g>
+<path d="M 250 84 L 250 226" fill="none" stroke="rgba(143,211,255,.35)" stroke-width="1" stroke-linecap="round"/>
+</svg>

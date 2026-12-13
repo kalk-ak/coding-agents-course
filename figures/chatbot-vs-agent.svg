@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="fig-cv" viewBox="0 0 760 320" width="760" height="320" role="img" aria-labelledby="cv-title cv-desc" font-family="'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#eef5fb">
+<title id="cv-title">A chatbot compared with a coding agent</title>
+<desc id="cv-desc">Left: you ask a chatbot why a test fails. It suggests some code, and you copy, paste and run it yourself. Right: a coding agent reads the files, runs the tests, sees one failure, edits the code, runs the tests again until they pass, and then tells you what it changed.</desc>
+<style>
+.cv-mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes cv1{0%,3.00%{opacity:0;transform:translateY(6px)}7.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.cv1{animation:cv1 10s ease-in-out 0.0s infinite both;}
+@keyframes cv2{0%,13.00%{opacity:0;transform:translateY(6px)}17.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.cv2{animation:cv2 10s ease-in-out 0.0s infinite both;}
+@keyframes cv3{0%,25.00%{opacity:0;transform:translateY(6px)}29.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.cv3{animation:cv3 10s ease-in-out 0.0s infinite both;}
+@keyframes cv4{0%,35.00%{opacity:0;transform:translateY(6px)}39.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.cv4{animation:cv4 10s ease-in-out 0.0s infinite both;}
+@keyframes cv5{0%,6.00%{opacity:0;transform:translateY(6px)}10.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.cv5{animation:cv5 10s ease-in-out 0.0s infinite both;}
+@keyframes cv6{0%,16.00%{opacity:0;transform:translateY(6px)}20.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.cv6{animation:cv6 10s ease-in-out 0.0s infinite both;}
+@keyframes cv7{0%,27.00%{opacity:0;transform:translateY(6px)}31.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.cv7{animation:cv7 10s ease-in-out 0.0s infinite both;}
+@keyframes cv8{0%,38.00%{opacity:0;transform:translateY(6px)}42.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.cv8{animation:cv8 10s ease-in-out 0.0s infinite both;}
+@keyframes cv9{0%,49.00%{opacity:0;transform:translateY(6px)}53.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.cv9{animation:cv9 10s ease-in-out 0.0s infinite both;}
+@keyframes cv10{0%,31.00%{opacity:0;transform:translateY(6px)}35.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.cv10{animation:cv10 10s ease-in-out 0.0s infinite both;}
+@keyframes cv11{0%,58.00%{opacity:0;transform:translateY(6px)}62.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.cv11{animation:cv11 10s ease-in-out 0.0s infinite both;}
+@media (prefers-reduced-motion:reduce){.fig-cv *{animation:none!important}}
+</style>
+<defs><marker id="cv-tip-8fd3ff" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8fd3ff"/></marker></defs>
+<rect x="0.75" y="0.75" width="758.5" height="318.5" rx="16" fill="#061b30" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/>
+<rect x="24" y="24" width="344" height="272" rx="14" fill="#0a2540" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/>
+<rect x="392" y="24" width="344" height="272" rx="14" fill="#0a2540" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/>
+<text x="44" y="58" font-size="18" fill="#8fd3ff" font-weight="600">A chatbot</text>
+<text x="412" y="58" font-size="18" fill="#8fd3ff" font-weight="600">A coding agent</text>
+<g class="cv1"><rect x="150" y="76" width="198" height="38" rx="16" fill="#14406a"/><text x="166" y="100">My test fails. Why?</text></g>
+<g class="cv2"><rect x="40" y="126" width="252" height="64" rx="16" fill="#0f3152" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/><text x="56" y="151">Maybe line 12. Try this:</text><text x="56" y="175" font-size="13" fill="#a8c0d6" class="cv-mono">line_12 = new_code()</text></g>
+<g class="cv3"><text x="44" y="222" fill="#a8c0d6">Then you copy it, paste it,</text><text x="44" y="244" fill="#a8c0d6">run it, and come back.</text></g>
+<g class="cv4"><text x="44" y="278" font-weight="600">It answers. You do the work.</text></g>
+<g class="cv5"><text x="412" y="98" font-size="13" class="cv-mono"><tspan fill="#8fd3ff">●</tspan> read SPEC.md and vitals.py</text></g>
+<g class="cv6"><text x="412" y="126" font-size="13" class="cv-mono"><tspan fill="#8fd3ff">●</tspan> ran the tests: <tspan fill="#ff5c8a">1 failed</tspan></text></g>
+<g class="cv7"><text x="412" y="154" font-size="13" class="cv-mono"><tspan fill="#8fd3ff">●</tspan> edited vitals.py</text></g>
+<g class="cv8"><text x="412" y="182" font-size="13" class="cv-mono"><tspan fill="#8fd3ff">●</tspan> ran the tests: <tspan fill="#5fe0a8">all pass</tspan></text></g>
+<g class="cv9"><text x="412" y="210" font-size="13" class="cv-mono"><tspan fill="#8fd3ff">●</tspan> told you what it changed</text></g>
+<g class="cv10"><path d="M 622 176 C 652 176, 652 121, 622 121" fill="none" stroke="#8fd3ff" stroke-width="1.8" stroke-linecap="round" marker-end="url(#cv-tip-8fd3ff)"/><text x="664" y="138" font-size="12" fill="#a8c0d6">repeats</text><text x="664" y="153" font-size="12" fill="#a8c0d6">until it</text><text x="664" y="168" font-size="12" fill="#a8c0d6">passes</text></g>
+<g class="cv11"><text x="412" y="278" font-weight="600">It does the work. You check it.</text></g>
+</svg>

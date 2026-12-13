@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="fig-am" viewBox="0 0 760 330" width="760" height="330" role="img" aria-labelledby="am-title am-desc" font-family="'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#eef5fb">
+<title id="am-title">AGENTS.md points to longer docs</title>
+<desc id="am-desc">Codex and OpenCode read AGENTS.md directly. Claude Code reads CLAUDE.md, which holds one line that pulls in AGENTS.md. AGENTS.md is short: the project, the commands, the rules, and a list of longer docs (the spec, the plan, progress notes and skills) that the agent reads only when it needs them.</desc>
+<style>
+.am-mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes am-flow{to{stroke-dashoffset:-28}}
+.am-flow{stroke-dasharray:7 7;animation:am-flow 1.4s linear infinite}
+@keyframes am1{0%,12.00%{opacity:0;transform:translateY(4px)}16.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.am1{animation:am1 10s ease-in-out 0.0s infinite both;}
+@keyframes am2{0%,22.00%{opacity:0;transform:translateY(4px)}26.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.am2{animation:am2 10s ease-in-out 0.0s infinite both;}
+@keyframes am3{0%,32.00%{opacity:0;transform:translateY(4px)}36.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.am3{animation:am3 10s ease-in-out 0.0s infinite both;}
+@keyframes am4{0%,42.00%{opacity:0;transform:translateY(4px)}46.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.am4{animation:am4 10s ease-in-out 0.0s infinite both;}
+@keyframes am5{0%,54.00%{opacity:0;transform:translateY(0px)}58.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.am5{animation:am5 10s ease-in-out 0.0s infinite both;}
+@keyframes am6{0%,60.00%{opacity:0;transform:translateY(0px)}64.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.am6{animation:am6 10s ease-in-out 0.0s infinite both;}
+@keyframes am7{0%,66.00%{opacity:0;transform:translateY(0px)}70.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.am7{animation:am7 10s ease-in-out 0.0s infinite both;}
+@keyframes am8{0%,72.00%{opacity:0;transform:translateY(0px)}76.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.am8{animation:am8 10s ease-in-out 0.0s infinite both;}
+@media (prefers-reduced-motion:reduce){.fig-am *{animation:none!important}}
+</style>
+<defs><marker id="am-tip-8fd3ff" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8fd3ff"/></marker></defs>
+<rect x="0.75" y="0.75" width="758.5" height="328.5" rx="16" fill="#061b30" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/>
+<rect x="24" y="74" width="140" height="40" rx="12" fill="#0f3152" stroke="#8fd3ff" stroke-width="1.5"/>
+<text x="94" y="99" font-weight="600" text-anchor="middle">Codex</text>
+<rect x="24" y="130" width="140" height="40" rx="12" fill="#0f3152" stroke="#8fd3ff" stroke-width="1.5"/>
+<text x="94" y="155" font-weight="600" text-anchor="middle">OpenCode</text>
+<rect x="24" y="232" width="140" height="40" rx="12" fill="#0f3152" stroke="#8fd3ff" stroke-width="1.5"/>
+<text x="94" y="257" font-weight="600" text-anchor="middle">Claude Code</text>
+<rect x="196" y="226" width="136" height="52" rx="10" fill="#0f3152" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/>
+<text x="264" y="248" font-size="14" font-weight="600" text-anchor="middle">CLAUDE.md</text>
+<text x="264" y="267" font-size="12" fill="#a8c0d6" text-anchor="middle" class="am-mono">@AGENTS.md</text>
+<path d="M 164 94 C 260 94, 280 122, 366 122" fill="none" stroke="#8fd3ff" stroke-width="2" stroke-linecap="round" marker-end="url(#am-tip-8fd3ff)" class="am-flow" stroke-opacity=".85"/>
+<path d="M 164 150 L 366 150" fill="none" stroke="#8fd3ff" stroke-width="2" stroke-linecap="round" marker-end="url(#am-tip-8fd3ff)" class="am-flow" stroke-opacity=".85"/>
+<path d="M 164 252 L 192 252" fill="none" stroke="#8fd3ff" stroke-width="2" stroke-linecap="round" marker-end="url(#am-tip-8fd3ff)" class="am-flow" stroke-opacity=".85"/>
+<path d="M 332 252 C 350 252, 350 244, 366 244" fill="none" stroke="#8fd3ff" stroke-width="2" stroke-linecap="round" marker-end="url(#am-tip-8fd3ff)" class="am-flow" stroke-opacity=".85"/>
+<text x="464" y="32" font-size="12.5" fill="#a8c0d6" text-anchor="middle">read every session</text>
+<text x="668" y="32" font-size="12.5" fill="#a8c0d6" text-anchor="middle">read only when needed</text>
+<path d="M 372 58 Q 372 46 384 46 L 536 46 L 556 66 L 556 294 Q 556 306 544 306 L 384 306 Q 372 306 372 294 Z" fill="#14406a" stroke="#8fd3ff" stroke-width="2" stroke-linecap="round"/>
+<path d="M 536 46 L 536 66 L 556 66" fill="none" stroke="#8fd3ff" stroke-width="1.5" stroke-linecap="round"/>
+<text x="388" y="76" font-size="16" font-weight="600">AGENTS.md</text>
+<g class="am1"><text x="388" y="104" font-size="12" fill="#eef5fb" class="am-mono"># Clinic toolkit</text></g>
+<g class="am2"><text x="388" y="132" font-size="12" fill="#8fd3ff" class="am-mono">## Commands</text><text x="388" y="152" font-size="12" fill="#eef5fb" class="am-mono">test: pytest -q</text></g>
+<g class="am3"><text x="388" y="180" font-size="12" fill="#8fd3ff" class="am-mono">## Rules</text><text x="388" y="200" font-size="12" fill="#eef5fb" class="am-mono">the spec is the truth</text></g>
+<g class="am4"><text x="388" y="228" font-size="12" fill="#8fd3ff" class="am-mono">## Read when needed</text><text x="388" y="248" font-size="12" fill="#a8c0d6" class="am-mono">docs/SPEC.md</text><text x="388" y="268" font-size="12" fill="#a8c0d6" class="am-mono">docs/PROGRESS.md</text><text x="388" y="288" font-size="12" fill="#a8c0d6" class="am-mono">.agents/skills/</text></g>
+<g class="am5"><path d="M 560 76 L 596 76" fill="none" stroke="#8fd3ff" stroke-width="2" stroke-linecap="round" marker-end="url(#am-tip-8fd3ff)" stroke-opacity=".85"/><rect x="600" y="56" width="136" height="40" rx="10" fill="#0f3152" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/><text x="668" y="81" font-size="12" text-anchor="middle" class="am-mono">docs/SPEC.md</text></g>
+<g class="am6"><path d="M 560 128 L 596 128" fill="none" stroke="#8fd3ff" stroke-width="2" stroke-linecap="round" marker-end="url(#am-tip-8fd3ff)" stroke-opacity=".85"/><rect x="600" y="108" width="136" height="40" rx="10" fill="#0f3152" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/><text x="668" y="133" font-size="12" text-anchor="middle" class="am-mono">docs/PLAN.md</text></g>
+<g class="am7"><path d="M 560 180 L 596 180" fill="none" stroke="#8fd3ff" stroke-width="2" stroke-linecap="round" marker-end="url(#am-tip-8fd3ff)" stroke-opacity=".85"/><rect x="600" y="160" width="136" height="40" rx="10" fill="#0f3152" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/><text x="668" y="185" font-size="12" text-anchor="middle" class="am-mono">docs/PROGRESS.md</text></g>
+<g class="am8"><path d="M 560 232 L 596 232" fill="none" stroke="#8fd3ff" stroke-width="2" stroke-linecap="round" marker-end="url(#am-tip-8fd3ff)" stroke-opacity=".85"/><rect x="600" y="212" width="136" height="40" rx="10" fill="#0f3152" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/><text x="668" y="237" font-size="12" text-anchor="middle" class="am-mono">.agents/skills/</text></g>
+</svg>

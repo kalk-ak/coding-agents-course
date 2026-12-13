@@ -1,0 +1,4 @@
+__pycache__/
+.work/
+.vercel/
+.DS_Store

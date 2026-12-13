@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="fig-cw" viewBox="0 0 760 250" width="760" height="250" role="img" aria-labelledby="cw-title cw-desc" font-family="'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#eef5fb">
+<title id="cw-title">Why a fresh chat helps</title>
+<desc id="cw-desc">Two bars showing the agent's working memory. One long chat fills up with task after task, old fixes and old logs until it is nearly full and old details get mixed in. A fresh chat for each task holds only the current task and leaves room to think.</desc>
+<style>
+.cw-mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes cw1{0%,4.00%{opacity:0;transform:scaleX(0)}9.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.cw1{animation:cw1 10s ease-in-out 0.0s infinite both;transform-box:fill-box;transform-origin:left center}
+@keyframes cw2{0%,11.00%{opacity:0;transform:scaleX(0)}16.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.cw2{animation:cw2 10s ease-in-out 0.0s infinite both;transform-box:fill-box;transform-origin:left center}
+@keyframes cw3{0%,18.00%{opacity:0;transform:scaleX(0)}23.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.cw3{animation:cw3 10s ease-in-out 0.0s infinite both;transform-box:fill-box;transform-origin:left center}
+@keyframes cw4{0%,25.00%{opacity:0;transform:scaleX(0)}30.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.cw4{animation:cw4 10s ease-in-out 0.0s infinite both;transform-box:fill-box;transform-origin:left center}
+@keyframes cw5{0%,32.00%{opacity:0;transform:scaleX(0)}37.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.cw5{animation:cw5 10s ease-in-out 0.0s infinite both;transform-box:fill-box;transform-origin:left center}
+@keyframes cw6{0%,39.00%{opacity:0;transform:scaleX(0)}44.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.cw6{animation:cw6 10s ease-in-out 0.0s infinite both;transform-box:fill-box;transform-origin:left center}
+@keyframes cw7{0%,47.00%{opacity:0;transform:translateY(6px)}51.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.cw7{animation:cw7 10s ease-in-out 0.0s infinite both;}
+@keyframes cw8{0%,56.00%{opacity:0;transform:scaleX(0)}61.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.cw8{animation:cw8 10s ease-in-out 0.0s infinite both;transform-box:fill-box;transform-origin:left center}
+@keyframes cw9{0%,62.00%{opacity:0;transform:translateY(6px)}66.00%,94.00%{opacity:1;transform:none}98.00%,100%{opacity:0;transform:none}}
+.cw9{animation:cw9 10s ease-in-out 0.0s infinite both;}
+@media (prefers-reduced-motion:reduce){.fig-cw *{animation:none!important}}
+</style>
+<rect x="0.75" y="0.75" width="758.5" height="248.5" rx="16" fill="#061b30" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/>
+<text x="32" y="44" font-size="17" fill="#eef5fb" font-weight="600">The agent's working memory (its context window)</text>
+<text x="32" y="96" font-weight="600">One long chat</text>
+<text x="32" y="115" font-size="12.5" fill="#a8c0d6">task after task</text>
+<text x="32" y="186" font-weight="600">A fresh chat per task</text>
+<text x="32" y="205" font-size="12.5" fill="#a8c0d6" class="cw-mono">/clear or /new</text>
+<rect x="230" y="78" width="496" height="36" rx="8" fill="#0a2540" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/>
+<rect x="230" y="168" width="496" height="36" rx="8" fill="#0a2540" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/>
+<g class="cw1"><rect x="232" y="80" width="84" height="32" rx="6" fill="#2c6596"/><text x="274.0" y="101" font-size="12.5" fill="#eef5fb" text-anchor="middle">task 1</text></g>
+<g class="cw2"><rect x="318" y="80" width="84" height="32" rx="6" fill="#2c6596"/><text x="360.0" y="101" font-size="12.5" fill="#eef5fb" text-anchor="middle">its fixes</text></g>
+<g class="cw3"><rect x="404" y="80" width="84" height="32" rx="6" fill="#3479b0"/><text x="446.0" y="101" font-size="12.5" fill="#eef5fb" text-anchor="middle">task 2</text></g>
+<g class="cw4"><rect x="490" y="80" width="80" height="32" rx="6" fill="#3479b0"/><text x="530.0" y="101" font-size="12.5" fill="#eef5fb" text-anchor="middle">old logs</text></g>
+<g class="cw5"><rect x="572" y="80" width="84" height="32" rx="6" fill="#3f8bc9"/><text x="614.0" y="101" font-size="12.5" fill="#eef5fb" text-anchor="middle">task 3</text></g>
+<g class="cw6"><rect x="658" y="80" width="66" height="32" rx="6" fill="#f0507e"/><text x="691.0" y="101" font-size="12.5" fill="#061b30" font-weight="600" text-anchor="middle">full</text></g>
+<g class="cw7"><text x="726" y="138" font-size="13" fill="#ff5c8a" text-anchor="end">Nearly full. Old details get mixed in.</text></g>
+<g class="cw8"><rect x="232" y="170" width="84" height="32" rx="6" fill="#3f8bc9"/><text x="274" y="191" font-size="12.5" text-anchor="middle">task 3</text></g>
+<g class="cw9"><text x="332" y="191" font-size="13" fill="#a8c0d6">Plenty of room to think.</text></g>
+</svg>

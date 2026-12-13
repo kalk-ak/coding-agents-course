@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="fig-rl" viewBox="0 0 760 306" width="760" height="306" role="img" aria-labelledby="rl-title rl-desc" font-family="'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#eef5fb">
+<title id="rl-title">A loop that works through a to-do list</title>
+<desc id="rl-desc">Five rounds. Each round a fresh agent starts, does one unchecked item from docs/TODO.md, and the script runs the tests and commits only if they pass. Round 3 fails, so nothing is committed and round 4 tries the same item again. After round 5 every item is checked and git has four commits.</desc>
+<style>
+.rl-mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes rl1{0.00%{opacity:0}1.42%{opacity:0}2.22%{opacity:1}18.61%{opacity:1}19.41%{opacity:0}100.00%{opacity:0}}
+.rl1{animation:rl1 18.0s linear 0.0s infinite both;opacity:0}
+@keyframes rl2{0.00%{opacity:0}18.09%{opacity:0}18.89%{opacity:1}35.28%{opacity:1}36.08%{opacity:0}100.00%{opacity:0}}
+.rl2{animation:rl2 18.0s linear 0.0s infinite both;opacity:0}
+@keyframes rl3{0.00%{opacity:0}34.76%{opacity:0}35.56%{opacity:1}51.94%{opacity:1}52.74%{opacity:0}100.00%{opacity:0}}
+.rl3{animation:rl3 18.0s linear 0.0s infinite both;opacity:0}
+@keyframes rl4{0.00%{opacity:0}51.42%{opacity:0}52.22%{opacity:1}68.61%{opacity:1}69.41%{opacity:0}100.00%{opacity:0}}
+.rl4{animation:rl4 18.0s linear 0.0s infinite both;opacity:0}
+@keyframes rl5{0.00%{opacity:0}68.09%{opacity:0}68.89%{opacity:1}85.28%{opacity:1}86.08%{opacity:0}100.00%{opacity:0}}
+.rl5{animation:rl5 18.0s linear 0.0s infinite both;opacity:0}
+@keyframes rl6{0.00%{opacity:0}84.76%{opacity:0}85.56%{opacity:1}96.67%{opacity:1}97.47%{opacity:0}100.00%{opacity:0}}
+.rl6{animation:rl6 18.0s linear 0.0s infinite both;opacity:1}
+@keyframes rl7{0.00%{opacity:0}13.09%{opacity:0}13.89%{opacity:1}96.67%{opacity:1}97.47%{opacity:0}100.00%{opacity:0}}
+.rl7{animation:rl7 18.0s linear 0.0s infinite both;opacity:1}
+@keyframes rl8{0.00%{opacity:0}29.76%{opacity:0}30.56%{opacity:1}96.67%{opacity:1}97.47%{opacity:0}100.00%{opacity:0}}
+.rl8{animation:rl8 18.0s linear 0.0s infinite both;opacity:1}
+@keyframes rl9{0.00%{opacity:0}63.09%{opacity:0}63.89%{opacity:1}96.67%{opacity:1}97.47%{opacity:0}100.00%{opacity:0}}
+.rl9{animation:rl9 18.0s linear 0.0s infinite both;opacity:1}
+@keyframes rl10{0.00%{opacity:0}79.76%{opacity:0}80.56%{opacity:1}96.67%{opacity:1}97.47%{opacity:0}100.00%{opacity:0}}
+.rl10{animation:rl10 18.0s linear 0.0s infinite both;opacity:1}
+@keyframes rl11{0.00%{opacity:0;transform:translateY(0px)}1.94%{opacity:0;transform:translateY(0px)}2.22%{opacity:1;transform:translateY(0px)}5.28%{opacity:1;transform:translateY(0px)}5.56%{opacity:1;transform:translateY(34px)}8.61%{opacity:1;transform:translateY(34px)}8.89%{opacity:1;transform:translateY(68px)}11.94%{opacity:1;transform:translateY(68px)}12.22%{opacity:1;transform:translateY(102px)}18.33%{opacity:1;transform:translateY(102px)}18.89%{opacity:1;transform:translateY(0px)}21.94%{opacity:1;transform:translateY(0px)}22.22%{opacity:1;transform:translateY(34px)}25.28%{opacity:1;transform:translateY(34px)}25.56%{opacity:1;transform:translateY(68px)}28.61%{opacity:1;transform:translateY(68px)}28.89%{opacity:1;transform:translateY(102px)}35.00%{opacity:1;transform:translateY(102px)}35.56%{opacity:1;transform:translateY(0px)}38.61%{opacity:1;transform:translateY(0px)}38.89%{opacity:1;transform:translateY(34px)}41.94%{opacity:1;transform:translateY(34px)}42.22%{opacity:1;transform:translateY(68px)}45.28%{opacity:1;transform:translateY(68px)}45.56%{opacity:1;transform:translateY(102px)}51.67%{opacity:1;transform:translateY(102px)}52.22%{opacity:1;transform:translateY(0px)}55.28%{opacity:1;transform:translateY(0px)}55.56%{opacity:1;transform:translateY(34px)}58.61%{opacity:1;transform:translateY(34px)}58.89%{opacity:1;transform:translateY(68px)}61.94%{opacity:1;transform:translateY(68px)}62.22%{opacity:1;transform:translateY(102px)}68.33%{opacity:1;transform:translateY(102px)}68.89%{opacity:1;transform:translateY(0px)}71.94%{opacity:1;transform:translateY(0px)}72.22%{opacity:1;transform:translateY(34px)}75.28%{opacity:1;transform:translateY(34px)}75.56%{opacity:1;transform:translateY(68px)}78.61%{opacity:1;transform:translateY(68px)}78.89%{opacity:1;transform:translateY(102px)}85.00%{opacity:1;transform:translateY(102px)}85.28%{opacity:0;transform:translateY(0px)}100.00%{opacity:0;transform:translateY(0px)}}
+.rl11{animation:rl11 18.0s linear 0.0s infinite both;opacity:0}
+@keyframes rl12{0.00%{transform:scale(1);opacity:.5}2.22%{transform:scale(1);opacity:.5}3.06%{transform:scale(1.9);opacity:1}5.56%{transform:scale(1);opacity:.5}18.89%{transform:scale(1);opacity:.5}19.72%{transform:scale(1.9);opacity:1}22.22%{transform:scale(1);opacity:.5}35.56%{transform:scale(1);opacity:.5}36.39%{transform:scale(1.9);opacity:1}38.89%{transform:scale(1);opacity:.5}52.22%{transform:scale(1);opacity:.5}53.06%{transform:scale(1.9);opacity:1}55.56%{transform:scale(1);opacity:.5}68.89%{transform:scale(1);opacity:.5}69.72%{transform:scale(1.9);opacity:1}72.22%{transform:scale(1);opacity:.5}100.00%{transform:scale(1);opacity:.5}}
+.rl12{animation:rl12 18.0s ease-out 0.0s infinite both;transform-box:fill-box;transform-origin:center}
+@keyframes rl13{0.00%{opacity:0}13.09%{opacity:0}13.89%{opacity:1}18.61%{opacity:1}19.41%{opacity:0}100.00%{opacity:0}}
+.rl13{animation:rl13 18.0s linear 0.0s infinite both;opacity:0}
+@keyframes rl14{0.00%{opacity:0}13.09%{opacity:0}13.89%{opacity:1}96.67%{opacity:1}97.47%{opacity:0}100.00%{opacity:0}}
+.rl14{animation:rl14 18.0s linear 0.0s infinite both;opacity:1}
+@keyframes rl15{0.00%{opacity:0}29.76%{opacity:0}30.56%{opacity:1}35.28%{opacity:1}36.08%{opacity:0}100.00%{opacity:0}}
+.rl15{animation:rl15 18.0s linear 0.0s infinite both;opacity:0}
+@keyframes rl16{0.00%{opacity:0}29.76%{opacity:0}30.56%{opacity:1}96.67%{opacity:1}97.47%{opacity:0}100.00%{opacity:0}}
+.rl16{animation:rl16 18.0s linear 0.0s infinite both;opacity:1}
+@keyframes rl17{0.00%{opacity:0}46.42%{opacity:0}47.22%{opacity:1}51.94%{opacity:1}52.74%{opacity:0}100.00%{opacity:0}}
+.rl17{animation:rl17 18.0s linear 0.0s infinite both;opacity:0}
+@keyframes rl18{0.00%{opacity:0}63.09%{opacity:0}63.89%{opacity:1}68.61%{opacity:1}69.41%{opacity:0}100.00%{opacity:0}}
+.rl18{animation:rl18 18.0s linear 0.0s infinite both;opacity:0}
+@keyframes rl19{0.00%{opacity:0}63.09%{opacity:0}63.89%{opacity:1}96.67%{opacity:1}97.47%{opacity:0}100.00%{opacity:0}}
+.rl19{animation:rl19 18.0s linear 0.0s infinite both;opacity:1}
+@keyframes rl20{0.00%{opacity:0}79.76%{opacity:0}80.56%{opacity:1}85.28%{opacity:1}86.08%{opacity:0}100.00%{opacity:0}}
+.rl20{animation:rl20 18.0s linear 0.0s infinite both;opacity:0}
+@keyframes rl21{0.00%{opacity:0}79.76%{opacity:0}80.56%{opacity:1}96.67%{opacity:1}97.47%{opacity:0}100.00%{opacity:0}}
+.rl21{animation:rl21 18.0s linear 0.0s infinite both;opacity:1}
+@media (prefers-reduced-motion:reduce){.fig-rl *{animation:none!important}}
+</style>
+<rect x="0.75" y="0.75" width="758.5" height="304.5" rx="16" fill="#061b30" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/>
+<rect x="24" y="36" width="226" height="206" rx="14" fill="#0a2540" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/>
+<text x="40" y="62" font-size="15" font-weight="600" class="rl-mono">docs/TODO.md</text>
+<rect x="272" y="36" width="216" height="206" rx="14" fill="#0a2540" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/>
+<rect x="510" y="36" width="226" height="206" rx="14" fill="#0a2540" stroke="rgba(143,211,255,.22)" stroke-width="1.5"/>
+<text x="526" y="62" font-size="15" font-weight="600">git log</text>
+<g class="rl1"><text x="380" y="62" font-size="15" font-weight="600" text-anchor="middle">Round 1</text></g>
+<g class="rl2"><text x="380" y="62" font-size="15" font-weight="600" text-anchor="middle">Round 2</text></g>
+<g class="rl3"><text x="380" y="62" font-size="15" font-weight="600" text-anchor="middle">Round 3</text></g>
+<g class="rl4"><text x="380" y="62" font-size="15" font-weight="600" text-anchor="middle">Round 4</text></g>
+<g class="rl5"><text x="380" y="62" font-size="15" font-weight="600" text-anchor="middle">Round 5</text></g>
+<g class="rl6"><text x="380" y="62" font-size="15" fill="#5fe0a8" font-weight="600" text-anchor="middle">All done</text></g>
+<rect x="40" y="85" width="16" height="16" rx="3" fill="none" stroke="#8fd3ff" stroke-width="1.5"/>
+<g class="rl7"><path d="M 43 93 L 47 97 L 53 89" fill="none" stroke="#5fe0a8" stroke-width="2.5" stroke-linecap="round"/></g>
+<text x="66" y="98" font-size="13" class="rl-mono">pulse_pressure</text>
+<rect x="40" y="119" width="16" height="16" rx="3" fill="none" stroke="#8fd3ff" stroke-width="1.5"/>
+<g class="rl8"><path d="M 43 127 L 47 131 L 53 123" fill="none" stroke="#5fe0a8" stroke-width="2.5" stroke-linecap="round"/></g>
+<text x="66" y="132" font-size="13" class="rl-mono">hypothermia</text>
+<rect x="40" y="153" width="16" height="16" rx="3" fill="none" stroke="#8fd3ff" stroke-width="1.5"/>
+<g class="rl9"><path d="M 43 161 L 47 165 L 53 157" fill="none" stroke="#5fe0a8" stroke-width="2.5" stroke-linecap="round"/></g>
+<text x="66" y="166" font-size="13" class="rl-mono">load_patients</text>
+<rect x="40" y="187" width="16" height="16" rx="3" fill="none" stroke="#8fd3ff" stroke-width="1.5"/>
+<g class="rl10"><path d="M 43 195 L 47 199 L 53 191" fill="none" stroke="#5fe0a8" stroke-width="2.5" stroke-linecap="round"/></g>
+<text x="66" y="200" font-size="13" class="rl-mono">summarize</text>
+<rect x="282" y="79" width="196" height="28" rx="8" fill="#14406a" class="rl11"/>
+<text x="292" y="98" font-size="14">1. fresh agent starts</text>
+<text x="292" y="132" font-size="14">2. does one item</text>
+<text x="292" y="166" font-size="14">3. script runs tests</text>
+<text x="292" y="200" font-size="14">4. commit if they pass</text>
+<g class="rl12"><title>A fresh agent starts each round</title><circle cx="466" cy="57" r="6" fill="#8fd3ff"/></g>
+<g class="rl13"><text x="380" y="232" font-size="13" fill="#5fe0a8" font-weight="600" text-anchor="middle">✓ tests pass: committed</text></g>
+<g class="rl14"><circle cx="532" cy="93" r="5" fill="#5fe0a8"/><text x="544" y="98" font-size="12.5" class="rl-mono">round 1 · pulse_pressure</text></g>
+<g class="rl15"><text x="380" y="232" font-size="13" fill="#5fe0a8" font-weight="600" text-anchor="middle">✓ tests pass: committed</text></g>
+<g class="rl16"><circle cx="532" cy="127" r="5" fill="#5fe0a8"/><text x="544" y="132" font-size="12.5" class="rl-mono">round 2 · hypothermia</text></g>
+<g class="rl17"><text x="380" y="232" font-size="13" fill="#ff5c8a" font-weight="600" text-anchor="middle">✗ tests fail: no commit</text></g>
+<g class="rl18"><text x="380" y="232" font-size="13" fill="#5fe0a8" font-weight="600" text-anchor="middle">✓ tests pass: committed</text></g>
+<g class="rl19"><circle cx="532" cy="161" r="5" fill="#5fe0a8"/><text x="544" y="166" font-size="12.5" class="rl-mono">round 4 · load_patients</text></g>
+<g class="rl20"><text x="380" y="232" font-size="13" fill="#5fe0a8" font-weight="600" text-anchor="middle">✓ tests pass: committed</text></g>
+<g class="rl21"><circle cx="532" cy="195" r="5" fill="#5fe0a8"/><text x="544" y="200" font-size="12.5" class="rl-mono">round 5 · summarize</text></g>
+<text x="24" y="278" font-size="14" fill="#a8c0d6">Each round starts with a fresh memory, so anything worth keeping lives in files and git.</text>
+</svg>
