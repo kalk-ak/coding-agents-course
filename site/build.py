@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "public" / "index.html"
 LAB_REPO = "https://github.com/kalk-ak/coding-agents-lab"
 COURSE_REPO = "https://github.com/kalk-ak/coding-agents-course"
+SITE = "https://coding-agents-course.vercel.app"  # link previews need full URLs
 
 # Short names for the route strip, in lesson order.
 SHORT_NAMES = ["What it is", "Set up", "Using it", "Your folder", "Skills", "Checking", "Loops",
@@ -89,7 +90,7 @@ def build():
 
     page = (TEMPLATE.replace("{{ROUTE}}", "\n".join(route_items))
             .replace("{{SECTIONS}}", "\n".join(sections))
-            .replace("{{LAB_REPO}}", LAB_REPO).replace("{{COURSE_REPO}}", COURSE_REPO)
+            .replace("{{LAB_REPO}}", LAB_REPO).replace("{{COURSE_REPO}}", COURSE_REPO).replace("{{SITE}}", SITE)
             .replace("{{LESSON_COUNT}}", str(len(lesson_paths))))
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(page)
@@ -105,6 +106,18 @@ TEMPLATE = r"""<!DOCTYPE html>
 <meta name="description" content="A short course on using AI coding agents well: Claude Code, Codex and OpenCode. Eight quick lessons with animated diagrams, a cheat sheet and a practice project.">
 <meta property="og:title" content="Working with coding agents">
 <meta property="og:description" content="A short course on using Claude Code, Codex and OpenCode well. Eight quick lessons, about 15 minutes of reading.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{SITE}}/">
+<meta property="og:image" content="{{SITE}}/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Working with coding agents: a short course on Claude Code, Codex and OpenCode, next to a diagram of the agent loop.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Working with coding agents">
+<meta name="twitter:description" content="A short course on using Claude Code, Codex and OpenCode well. Eight quick lessons, about 15 minutes of reading.">
+<meta name="twitter:image" content="{{SITE}}/og.png">
+<link rel="canonical" href="{{SITE}}/">
 <meta name="theme-color" content="#0a2540">
 <meta name="claude:search" content="A short course on using AI coding agents (Claude Code, Codex and OpenCode), on one long page. Eight short lessons with animated diagrams and charts, each with an optional exercise on a practice project, plus a command cheat sheet. Deep navy page with a looping diagram of how an agent works; reads like a handbook or tutorial.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a2540'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%238fd3ff' stroke-width='3'/%3E%3Ccircle cx='22.4' cy='9.6' r='3.4' fill='%23ff5c8a'/%3E%3C/svg%3E">

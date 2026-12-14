@@ -39,4 +39,5 @@ These tools change fast. If a command doesn't work, run the tool's `--help` or a
 
 The lessons are plain Markdown. `python3 site/figures.py` draws the animated figures in `figures/`, and
 `python3 site/build.py` turns everything into one page, `public/index.html` (it needs
-[pandoc](https://pandoc.org)). Vercel serves the `public/` folder.
+[pandoc](https://pandoc.org)). `python3 site/card.py` draws `public/og.png`, the picture that shows up
+when someone shares the link (it needs chromium). Vercel serves the `public/` folder.
